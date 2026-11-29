@@ -4,7 +4,7 @@ Compara o manifest.json (fonte de verdade autoral, editado à mão) com o que
 está publicado no pack Deadheim do Thunderstore.
 
 Por que virou um checador e não um gerador: o manifest declara as versões que
-o SERVIDOR roda de fato (BepInEx/plugins/ em loboda.dathost.net), não as
+o SERVIDOR roda de fato (BepInEx/plugins/ na VPS Meteor 2.27.112.156), não as
 versões mais recentes do pack. Gerar o manifest a partir do pack publicado
 foi a causa de um desalinhamento real -- o pack levou a versão do Jotunn (e
 de outros mods) na frente do servidor, o manifest seguiu o pack, e jogadores
@@ -250,7 +250,7 @@ def cmd_write(out_path):
         "_comment": (
             "Fonte de verdade autoral: edite à mão. As versões aqui devem bater "
             "com o que roda em BepInEx/plugins/ no servidor de producao "
-            "(loboda.dathost.net) -- nao com o pack Deadheimmods/Deadheim do "
+            "(VPS Meteor 2.27.112.156) -- nao com o pack Deadheimmods/Deadheim do "
             "Thunderstore. Rode installer/generate-manifest.py --check para ver "
             "onde o pack publicado diverge deste manifest, so como aviso; ele "
             "nao sobrescreve mais o arquivo."
